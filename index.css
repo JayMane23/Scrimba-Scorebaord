@@ -1,0 +1,74 @@
+.wallpoet-regular {
+  font-family: "Wallpoet", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+body {
+    margin: 0;
+    background-color: #1B244A;
+}
+
+.container {
+    display: flex;
+    justify-content: space-around;
+}
+
+.home-side,
+.guest-side {
+    display: flex;
+    gap: 30px;
+    flex-direction: column;
+    padding: 10px;
+    align-items: center; 
+}
+
+
+.scoreboard-heading{
+    color: white;
+    font-size: 40px;
+    text-align: center;
+    margin: 0;
+    
+}
+
+.scoreboard {
+    background-color: #080001;
+    color: #F94F6D;
+    font-size: 90px;
+    text-align:center;
+    padding: 17px;
+    border-radius: 5px;   
+    width: 175px; 
+}
+
+.scoreboard-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+
+.scoreboard-button {
+    border: 1px solid #9AABD8;
+    background-color: transparent;
+    color: #9AABD8;
+    font-size: 18px;
+    width: 45px;
+    height: 45px;
+    border-radius: 5px;
+}
+
+.new-game-button {
+   padding: 10px;
+   text-align: center;
+   font-size: 25px; 
+   font-weight: bolder;
+   font-style: italic;
+   font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+ 
+}
+
+.new-game-box {
+   text-align: center;
+   margin: 17px;
+}

@@ -1,0 +1,58 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="index.css">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Wallpoet&display=swap" >
+    </head>
+    
+    <body>
+        <div class="container">
+            <div class="home-side">
+                <h3 class="scoreboard-heading">HOME</h3>
+                <div class="scoreboard wallpoet-regular" id="home-scoreboard">
+                   0
+                </div>
+                <div class="scoreboard-buttons">
+                    <button class="scoreboard-button wallpoet-regular" onclick="changeHomeScore(1)">+1</button>
+                    <button class="scoreboard-button wallpoet-regular" onclick="changeHomeScore(2)">+2</button>
+                    <button class="scoreboard-button wallpoet-regular" onclick="changeHomeScore(3)">+3</button>
+                </div>
+                
+                <!-- adding the reducing button -->
+                <div class="scoreboard-buttons">
+                    <button class="scoreboard-button wallpoet-regular" onclick="changeHomeScore(-1)">-1</button>
+                    <button class="scoreboard-button wallpoet-regular" onclick="changeHomeScore(-2)">-2</button>
+                    <button class="scoreboard-button wallpoet-regular" onclick="changeHomeScore(-3)">-3</button>
+                </div>
+             </div>
+            
+            <div class="guest-side">
+                <h3 class="scoreboard-heading">GUEST</h3>
+                 <div class="scoreboard wallpoet-regular" id="guest-scoreboard">
+                   0
+                </div>
+                  <div class="scoreboard-buttons">
+                    <button class="scoreboard-button wallpoet-regular" onclick="changeGuestScore(1)">+1</button>
+                    <button class="scoreboard-button wallpoet-regular" onclick="changeGuestScore(2)">+2</button>
+                    <button class="scoreboard-button wallpoet-regular" onclick="changeGuestScore(3)">+3</button>
+                </div>
+                
+                <!-- adding the reducing button -->
+                <div class="scoreboard-buttons">
+                    <button class="scoreboard-button wallpoet-regular" onclick="changeGuestScore(-1)">-1</button>
+                    <button class="scoreboard-button wallpoet-regular" onclick="changeGuestScore(-2)">-2</button>
+                    <button class="scoreboard-button wallpoet-regular" onclick="changeGuestScore(-3)">-3</button>
+              </div>
+                
+            </div>
+                                   
+        </div>
+           
+        <!-- creating new game button> -->           
+        <div class= "new-game-box">
+                  <button class="new-game-button" onclick="newGame()">START NEW GAME</button>                      
+        </div>      
+             
+        <script src="index.js"></script>
+    </body>
+</html>
+
